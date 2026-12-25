@@ -102,8 +102,6 @@ To become a trusted, world-class AI brand from Bangladesh, one that:
 
 [**Softmax ↗**](https://zpria.tech): A modern company website with a clean, fast design.
 
-[**AUREX Leather ↗**](https://zpria.tech): A brand website for a premium leather products business.
-
 [**AI Meal Board ↗**](https://zpria.tech): An AI meal planner for meals and weekly food plans.
 
 [**StrikeHell ↗**](https://zpria.tech): An interactive web game.
